@@ -12,7 +12,7 @@ class GradeApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(home: GradePage()); // <-- ลบ const ตรงนี้ออก ให้เป็น MaterialApp(home: const GradePage())
+    return const MaterialApp(home: GradePage());
   }
 }
 
